@@ -1,0 +1,63 @@
+####################################
+# Maven / Build
+####################################
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+####################################
+# Logs
+####################################
+*.log
+*.log.*
+test_output.txt
+
+####################################
+# Spring Boot local configs
+####################################
+application-local.properties
+src/main/resources/application-local.properties
+
+####################################
+# STS / Eclipse
+####################################
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.metadata/
+.springBeans
+.sts4-cache
+
+####################################
+# IntelliJ IDEA
+####################################
+.idea
+*.iws
+*.iml
+*.ipr
+
+####################################
+# NetBeans
+####################################
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+####################################
+# VS Code
+####################################
+.vscode/
+
+####################################
+# OS / Misc
+####################################
+bin/
+HELP.md
